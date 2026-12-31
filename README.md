@@ -1,6 +1,6 @@
 # The Hollow City: What Lies Beneath (AYN Thor)
 
-**Private copy. Keep this repository private.** © Corrupt999wrld, all rights reserved.
+**** © Corrupt999wrld, all rights reserved.
 
 The 3DS dark fantasy RPG as an Android app made for the AYN Thor: the game view on the top screen, menus and touch on the bottom screen, sharper graphics and 60 frames a second.
 
