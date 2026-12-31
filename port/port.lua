@@ -168,7 +168,8 @@ local function tap(x, y)
   gameTouch(nil, x, y)
 end
 
--- R1 is A, and L1 opens and closes the bag, so your thumbs can stay on the sticks
+-- R1 is A, and L1 opens and closes the bag (in a shop it asks), so your thumbs can
+-- stay on the sticks
 function love.gamepadpressed(j, b)
   if (b == "leftstick" and j:isGamepadDown("rightstick"))
     or (b == "rightstick" and j:isGamepadDown("leftstick")) then
@@ -178,7 +179,8 @@ function love.gamepadpressed(j, b)
   elseif b == "rightshoulder" then gamePad(j, "a")
   elseif b == "leftshoulder" then
     local state = PORT_STATE()
-    if state == "walk" then gamePad(j, "y") elseif state == "bag" then gamePad(j, "b") end
+    if state == "walk" or state == "shop" or state == "tavern" or state == "wizard" then gamePad(j, "y")
+    elseif state == "bag" then gamePad(j, "b") end
   else gamePad(j, named(b)) end
 end
 

@@ -11,6 +11,8 @@ The 3DS dark fantasy RPG as an Android app made for the AYN Thor: the game view 
 
 Installing a newer APK over an older one keeps your save. Uninstalling the app deletes it.
 
+What is in each release is listed on the Releases page and in [CHANGELOG.md](CHANGELOG.md).
+
 ## Weather
 Clear nights, rain, thunder, storms and snow come and go at random, each for a random time. Storms never last more than five minutes.
 
@@ -25,7 +27,7 @@ In thunder, storms and snow you get cold: after a few seconds out in it the scre
 | A or R1 | talk, enter, open, attack |
 | X or R2 | strike, or load and shoot |
 | B | leave, or go back |
-| Y or L1 | open your bag |
+| Y or L1 | open your bag. In a shop, ask about what you are pointing at |
 | SELECT | pause and controls |
 | Press both sticks in | set the A/B/X/Y layout again |
 

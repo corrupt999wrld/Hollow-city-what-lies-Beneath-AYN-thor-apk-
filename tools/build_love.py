@@ -24,10 +24,10 @@ PATCHES["main.lua"] = [
     # the controls screen names the Thor's buttons
     ('local KEYS = {{"Circle Pad or D-Pad", "move"}, {"Hold D-Pad Up", "run"}, {"L / R", "turn"},\n'
      '  {"A", "talk, enter, open, attack"}, {"X", "strike, or load and shoot"}, {"B", "leave, or go back"},\n'
-     '  {"Y", "open your bag"}, {"SELECT", "this menu"}, {"START twice", "quit the game"}}',
+     '  {"Y", "your bag; in a shop, ask"}, {"SELECT", "this menu"}, {"START twice", "quit the game"}}',
      'local KEYS = {{"Left Stick or D-Pad", "move"}, {"Right Stick", "look around"}, {"Hold L2", "run"},\n'
      '  {"A or R1", "talk, enter, open, attack"}, {"X or R2", "strike, or load and shoot"}, {"B", "leave, or go back"},\n'
-     '  {"Y or L1", "open your bag"}, {"SELECT", "this menu"}, {"START twice", "quit the game"}}'),
+     '  {"Y or L1", "your bag; in a shop, ask"}, {"SELECT", "this menu"}, {"START twice", "quit the game"}}'),
     ('text("In a fight: D-Pad picks, Left and Right aim, X loads."',
      'text("In a fight: stick or D-Pad picks and aims, X loads."'),
     # no crowd limit: everyone is drawn in full
@@ -57,6 +57,15 @@ PATCHES["view.lua"] = [
     ("local column = math.floor(o.sx/5)", "local column = math.floor(o.sx/CW)"),
     ("share(math.min(budget or 4400, 3000), 900)",
      "share(math.min(budget or 4400, PORT_BUDGET or 3000), PORT_BUDGET or 900)"),
+]
+
+# the city sky is painted pictures, and the weather's clouds are soft ones (port/sky.lua)
+PATCHES["view.lua"].append(
+    ('  local bands = {"0B0A14"',
+     '  if PORT_SKY then return PORT_SKY(ang, eye, t, V.clouds) end\n  local bands = {"0B0A14"'))
+PATCHES["weather.lua"] = [
+    ("  if not c or n <= 0 then return end\n",
+     "  if not c or n <= 0 then return end\n  if PORT_CLOUDS then return PORT_CLOUDS(c, n, turn, t) end\n"),
 ]
 
 # lamp and fire glows: round, not the eight-sided 3DS stand-in

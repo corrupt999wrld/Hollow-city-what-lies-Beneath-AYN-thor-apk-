@@ -97,18 +97,38 @@ local function picture(blocks, colour)
   return {img = img, x = x0 - 0.25, y = y0 - 0.25}
 end
 
+-- the townsfolk and their portraits: traced 8x finer by
+-- tools/make_npc_art.py. anything it did not make is rebuilt here
+local Made = require("art_index")
+local function sharp(name, q)
+  local m = Made.art[name]
+  if not m then return end
+  local sum = 0
+  for i = 1, #q do sum = sum + (i % 97 + 1)*q[i] end
+  if sum % 2147483647 ~= m[3] then return end -- the art changed since
+  local ok, img = pcall(g.newImage, "textures/art_" .. name .. ".png", {mipmaps = true})
+  if not ok then ok, img = pcall(g.newImage, "textures/art_" .. name .. ".png") end
+  if not ok then return end
+  img:setFilter("linear", "linear")
+  pcall(img.setMipmapFilter, img, "linear")
+  local k = 1/Made.factor
+  return {img = img, x = m[1] - Made.pad*k, y = m[2] - Made.pad*k, k = k}
+end
+
 -- the townsfolk, portraits and hands
 local arts = {}
+PORT_ARTS = arts -- the tests look here
 function Pix.blit(name, x, y, s)
   local art = arts[name]
   if not art then
     local q = Pixels[name].blocks
-    art = picture(q, function(c) return Pixels.pal[c] end)
+    art = sharp(name, q) or picture(q, function(c) return Pixels.pal[c] end)
+    art.k = art.k or 1/4
     art.last = q[#q]
     arts[name] = art
   end
   g.setColor(1, 1, 1)
-  g.draw(art.img, x + art.x*s, y + art.y*s, 0, s/4, s/4)
+  g.draw(art.img, x + art.x*s, y + art.y*s, 0, s*art.k, s*art.k)
   local k = Pixels.pal[art.last] -- leave the colour as the block drawing did
   g.setColor(k[1], k[2], k[3])
 end

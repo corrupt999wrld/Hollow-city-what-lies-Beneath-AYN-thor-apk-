@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # the release notes need the history and tags
       - uses: actions/checkout@v4
         with:
           repository: love2d/love-android
@@ -42,9 +44,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          last=$(git tag --list 'v1.*' --sort=-v:refname | head -n 1)
+          python3 tools/release_notes.py "$last" > "$RUNNER_TEMP/notes.md"
           gh release create "v1.$GITHUB_RUN_NUMBER" HollowCity-Thor.apk \
             --title "Hollow City for AYN Thor v1.$GITHUB_RUN_NUMBER" \
-            --notes "Download HollowCity-Thor.apk on the Thor and open it to install. Installing over an older one keeps your save."
+            --notes-file "$RUNNER_TEMP/notes.md"
       - name: Keep the build log and APK on a side branch
         if: always()
         env:
