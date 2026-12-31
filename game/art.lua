@@ -92,7 +92,11 @@ function A.bars(hp, max, st, full)
   circ("B8332A", 20, 200, 6); circ("B8332A", 30, 200, 6); poly("B8332A", 14, 203, 36, 203, 25, 216)
   rect("000000", 44, 191, 150, 13); rect("8A0707", 45, 192, 148*math.max(0, hp)/max, 11)
   rect("000000", 44, 212, 150, 11); rect("FFE11A", 45, 213, 148*math.min(1, st/full), 9)
-  hex("000000"); g.print(math.floor(st).."/"..full, 100, 210)
+  local n = math.floor(st).."/"..full
+  if st < full*0.6 then -- the number sits on the empty part of the bar: light on dark
+    hex("000000"); g.print(n, 101, 211)
+    hex("FFFFFF"); g.print(n, 100, 210)
+  else hex("000000"); g.print(n, 100, 210) end
   hex("FFFFFF"); g.print(math.floor(hp).."/"..max, 100, 191)
 end
 return A

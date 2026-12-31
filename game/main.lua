@@ -23,6 +23,7 @@ local Mate = require("buddy")
 local Bard = require("bard")
 local Wares = require("wares")
 local Save = require("savefile")
+local Weather = require("weather")
 
 local function weapon(id, name, power, sta, r, gr, b, bow)
   C.items[id] = {name=name, type="weapon", power=power, sta=sta, blade={r, gr, b}, bow=bow}
@@ -84,6 +85,7 @@ local function loadSound()
   end
   if snd.fire then snd.fire:setLooping(true) end
   Voice.load()
+  Weather.load()
 end
 
 -- only the music you can hear is loaded: each streaming song holds its file
@@ -143,6 +145,8 @@ local function updateSound(dt)
       if not snd.fire:isPlaying() then snd.fire:play() end
     elseif snd.fire:isPlaying() then snd.fire:stop() end
   end
+  -- rain and thunder: full in the street, muffled indoors, silent underground
+  Weather.sound((state == "title" or place == "dungeon") and 0 or place == "city" and 1 or 0.3)
 end
 
 -- PLAYER ----------------------------------------------------------
@@ -1373,6 +1377,7 @@ end
 -- LOOP ------------------------------------------------------------
 function love.load()
   math.randomseed(os.time())
+  Weather.start()
   newPlayer()
   spawnBeggars()
   loadSound()
@@ -1468,8 +1473,15 @@ function love.update(dt)
   X.update(dt)
   local resting = state == "title" or state == "pause" or state == "journal"
   if not resting then
-    regen = regen + dt
-    if regen >= 5 then regen, p.sta = regen - 5, math.min(maxSta(), p.sta + 1) end
+    Weather.update(real)
+    if place == "city" and Weather.harsh() then
+      -- out in a storm or the snow: no resting, and it wears you down
+      p.sta = math.max(0, p.sta - Weather.chill(real))
+      regen = 0
+    else
+      regen = regen + dt
+      if regen >= 5 then regen, p.sta = regen - 5, math.min(maxSta(), p.sta + 1) end
+    end
   end
   -- out walking, a message stays a few seconds and then the controls come back
   if state == "walk" and msg ~= "" then
@@ -1669,6 +1681,12 @@ local function drawWorld()
   local busy = state ~= "walk" and state ~= "caught" -- talk box, bag or menu open
   -- (drunk AND talking is the heaviest moment there is, so trim more then)
   local budget = not busy and 4400 or drunk > 0 and 2000 or 3000
+  local out = place == "city"
+  Weather.busy(busy)
+  if out then budget = budget - Weather.cost() end -- the rain has to be paid for
+  V.snow = out and Weather.snow or 0
+  V.clouds = out and Weather.clouds or nil
+  V.ground = out and Weather.ground or nil
   V.draw(sc, hx, hy, ang + drunk*0.06*math.sin(clock*1.4), list, eye, clock, drunk, budget)
 end
 
@@ -1688,6 +1706,7 @@ local function drawTitle()
   for _, t in ipairs({Wd.props, Wd.people}) do
     for _, o in ipairs(t) do list[#list+1] = {o[2], o[3], o[1]} end
   end
+  V.snow, V.clouds, V.ground = 0, nil, nil -- the title screen has a storm of its own
   V.draw(nil, 400, 510 + 170*math.cos(clock*0.08), -math.pi/2 + 0.1*math.sin(clock*0.13), list, eye, clock)
   A.title()
 end
@@ -1747,6 +1766,7 @@ local function drawTop()
     return
   end
   drawWorld()
+  if place == "city" then Weather.draw(eye) end
   if state == "chest" then return Chest.scene(D.t, eye, D.found, X.icon) end
   if state == "caught" and crime.t > 0.25 then -- you were seen
     g.setColor(0.08, 0.02, 0.02); g.rectangle("fill", 176, 30, 48, 64)
@@ -1773,6 +1793,7 @@ local function drawTop()
     local _, kind = near()
     if kind == "loot" then Loot.eye(200, 26) end -- is anyone looking?
   end
+  if place == "city" and state ~= "caught" then Weather.warn() end
 end
 
 -- what row i of a shop's list is selling, for its picture

@@ -11,6 +11,11 @@ The 3DS dark fantasy RPG as an Android app made for the AYN Thor: the game view 
 
 Installing a newer APK over an older one keeps your save. Uninstalling the app deletes it.
 
+## Weather
+Clear nights, rain, thunder, storms and snow come and go at random, each for a random time. Storms never last more than five minutes.
+
+In thunder, storms and snow you get cold: the screen warns you, and your stamina drains until you get indoors or down into a dungeon. Plain rain is harmless.
+
 ## Controls
 | Button | Does |
 |---|---|

@@ -47,9 +47,9 @@ PATCHES["view.lua"] = [
     ("  nb, np, nc = 0, 0, 0\n", "  nb, np, nc = 0, 0, 0\n  if PORT_WALLS_CLEAR then PORT_WALLS_CLEAR() end\n"),
     # the walls go down first, then the flat trim on top of them
     ("  for i = 1, nb, 8 do\n", "  if PORT_WALLS then PORT_WALLS() end\n  for i = 1, nb, 8 do\n"),
-    # grain and seams over the floor colours
-    ("  paint(eye, t, true)\n",
-     "  if PORT_FLOOR then PORT_FLOOR(sc, x, y, ang) end\n  paint(eye, t, true)\n"),
+    # grain and seams over the floor colours, under any puddles
+    ("  if V.ground and not sc then V.ground(eye) end\n",
+     "  if PORT_FLOOR then PORT_FLOOR(sc, x, y, ang) end\n  if V.ground and not sc then V.ground(eye) end\n"),
     ("local RANGE = 120", "local RANGE = 230"),
     ("local k = d < 65 and 0 or (d - 65)/(RANGE - 65)", "local k = d < 125 and 0 or (d - 125)/(RANGE - 125)"),
     ("local z = zbuf[math.floor(o.sx/5)]", "local z = zbuf[math.floor(o.sx/CW)]"),
@@ -109,6 +109,10 @@ for name in os.listdir(port):
 for name in os.listdir(os.path.join(port, "textures")):
     if name.endswith(".png"):
         files["textures/" + name] = open(os.path.join(port, "textures", name), "rb").read()
+# fuller, stereo versions of some sounds take the place of the 3DS ones
+for name in os.listdir(os.path.join(port, "sounds")):
+    if name.endswith(".wav"):
+        files[name] = open(os.path.join(port, "sounds", name), "rb").read()
 
 os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:

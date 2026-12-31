@@ -29,6 +29,8 @@ edit("gradle.properties", r"^app\.version_name=.*$", "app.version_name=1.%d" % i
 
 edit("app/src/main/AndroidManifest.xml", r'android:name="org\.love2d\.android\.GameActivity"',
      'android:name="com.corrupt999wrld.hollowcity.HollowActivity"')
+# the game never listens, so it should not ask for the microphone
+edit("app/src/main/AndroidManifest.xml", r'^[ \t]*<uses-permission android:name="android\.permission\.RECORD_AUDIO" />\n', "")
 # the Thor is 64-bit: one engine build keeps the app small
 edit("love/build.gradle", r"abiFilters 'armeabi-v7a', 'arm64-v8a'", "abiFilters 'arm64-v8a'")
 # code shrinking off in both modules, so nothing the engine or our screen needs is stripped
