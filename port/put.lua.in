@@ -1,0 +1,45 @@
+local hint = 0
+-- same joining rule as the 3DS, but the likeliest neighbour is tried first:
+-- there are eight times as many columns here. base = a wall texture, which by
+-- its nature has nothing on top of it yet
+local function put(x, y, h, r, gr, b, p, base)
+  if y < 0 then h, y = h + y, 0 end
+  if y + h > 240 then h = 240 - y end
+  if h < 0.3 then return end -- too small to see
+  local i = hint
+  for _ = 1, np do
+    i = i < np and i + 1 or 1
+    local o = prev[i]
+    if o then
+      local dy = B[o+2] - y
+      if dy < 0.45 and dy > -0.45 then
+        local dh, dx = B[o+3] - h, B[o+1] + B[o+8] - x
+        if dh < 0.45 and dh > -0.45 and dx < 0.01 and dx > -0.01 and B[o+4] == p then
+          local dr, dg, db = B[o+5] - r, B[o+6] - gr, B[o+7] - b
+          if dr < 0.045 and dr > -0.045 and dg < 0.045 and dg > -0.045 and db < 0.045 and db > -0.045 then
+            -- only join if nothing under it in this column would end up on top
+            local safe = true
+            if not base then
+              for j = 1, nc do
+                local c = cur[j]
+                if c > o and B[c+2] < y + h and B[c+2] + B[c+3] > y then safe = false break end
+              end
+            end
+            if safe then
+              B[o+8] = B[o+8] + CW
+              nc = nc + 1; cur[nc] = o
+              prev[i] = false
+              hint = i
+              return
+            end
+          end
+        end
+      end
+    end
+  end
+  B[nb+1], B[nb+2], B[nb+3], B[nb+4], B[nb+5], B[nb+6], B[nb+7], B[nb+8] = x, y, h, p, r, gr, b, CW
+  nc = nc + 1; cur[nc] = nb
+  nb = nb + 8
+end
+local function nextColumn() prev, cur, np, nc, hint = cur, prev, nc, 0, 0 end
+

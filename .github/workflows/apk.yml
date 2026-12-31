@@ -1,0 +1,61 @@
+name: Build APK
+
+on:
+  push:
+    branches: [main]
+    paths: [game/**, port/**, android/**, tools/**, keystore/**, .github/workflows/**]
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: love2d/love-android
+          ref: 11.5a
+          submodules: recursive
+          path: love-android
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Build
+        run: |
+          set -o pipefail
+          {
+            python3 tools/build_love.py game port "$RUNNER_TEMP/game.love"
+            python3 tools/patch_android.py love-android . "$RUNNER_TEMP/game.love" "$GITHUB_RUN_NUMBER"
+            yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;25.2.9519653" > /dev/null || true
+            cd love-android
+            ./gradlew assembleEmbedNoRecordRelease --no-daemon \
+              -Pandroid.injected.signing.store.file="$GITHUB_WORKSPACE/keystore/hollow.p12" \
+              -Pandroid.injected.signing.store.password=hollowcity \
+              -Pandroid.injected.signing.key.alias=hollow \
+              -Pandroid.injected.signing.key.password=hollowcity
+            cp app/build/outputs/apk/embedNoRecord/release/app-embed-noRecord-release.apk ../HollowCity-Thor.apk
+          } 2>&1 | tee build.log
+      - name: Publish the APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v1.$GITHUB_RUN_NUMBER" HollowCity-Thor.apk \
+            --title "Hollow City for AYN Thor v1.$GITHUB_RUN_NUMBER" \
+            --notes "Download HollowCity-Thor.apk on the Thor and open it to install. Installing over an older one keeps your save."
+      - name: Keep the build log and APK on a side branch
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STATUS: ${{ job.status }}
+        run: |
+          mkdir side
+          cp build.log side/ 2>/dev/null || echo "no log" > side/build.log
+          cp HollowCity-Thor.apk side/ 2>/dev/null || true
+          cd side
+          git init -q -b ci-log
+          git add -A
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "build $GITHUB_RUN_NUMBER: $STATUS"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}" ci-log
