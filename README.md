@@ -14,7 +14,7 @@ Installing a newer APK over an older one keeps your save. Uninstalling the app d
 ## Weather
 Clear nights, rain, thunder, storms and snow come and go at random, each for a random time. Storms never last more than five minutes.
 
-In thunder, storms and snow you get cold: the screen warns you, and your stamina drains until you get indoors or down into a dungeon. Plain rain is harmless.
+In thunder, storms and snow you get cold: after a few seconds out in it the screen warns you, and then your stamina drains until you get indoors or down into a dungeon. Plain rain is harmless.
 
 ## Controls
 | Button | Does |
