@@ -1,0 +1,1054 @@
+/home/runner/work/_temp/game.love 346 files
+patched for The Hollow City, build 5
+yes: standard output: Broken pipe
+Downloading https://services.gradle.org/distributions/gradle-8.1-bin.zip
+...........10%............20%............30%............40%............50%............60%............70%............80%...........90%............100%
+
+Welcome to Gradle 8.1!
+
+Here are the highlights of this release:
+ - Stable configuration cache
+ - Experimental Kotlin DSL assignment syntax
+ - Building with Java 20
+
+For more details see https://docs.gradle.org/8.1/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. See https://docs.gradle.org/8.1/userguide/gradle_daemon.html#sec:disabling_the_daemon.
+Daemon will be stopped at the end of the build 
+Checking the license for package Android SDK Build-Tools 33.0.1 in /usr/local/lib/android/sdk/licenses
+License for package Android SDK Build-Tools 33.0.1 accepted.
+Preparing "Install Android SDK Build-Tools 33.0.1 v.33.0.1".
+"Install Android SDK Build-Tools 33.0.1 v.33.0.1" ready.
+Installing Android SDK Build-Tools 33.0.1 in /usr/local/lib/android/sdk/build-tools/33.0.1
+"Install Android SDK Build-Tools 33.0.1 v.33.0.1" complete.
+"Install Android SDK Build-Tools 33.0.1 v.33.0.1" finished.
+> Task :love:preBuild UP-TO-DATE
+> Task :love:preEmbedReleaseBuild UP-TO-DATE
+> Task :love:configureNdkBuildRelease[arm64-v8a]
+
+> Task :love:buildNdkBuildRelease[arm64-v8a]
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/src/audio/android/SDL_androidaudio.c:203:6: warning: no previous prototype for function 'ANDROIDAUDIO_ResumeDevices' [-Wmissing-prototypes]
+C/C++: void ANDROIDAUDIO_ResumeDevices(void) {}
+C/C++:      ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/src/audio/android/SDL_androidaudio.c:203:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+C/C++: void ANDROIDAUDIO_ResumeDevices(void) {}
+C/C++: ^
+C/C++: static 
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/src/audio/android/SDL_androidaudio.c:204:6: warning: no previous prototype for function 'ANDROIDAUDIO_PauseDevices' [-Wmissing-prototypes]
+C/C++: void ANDROIDAUDIO_PauseDevices(void) {}
+C/C++:      ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/src/audio/android/SDL_androidaudio.c:204:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+C/C++: void ANDROIDAUDIO_PauseDevices(void) {}
+C/C++: ^
+C/C++: static 
+C/C++: 2 warnings generated.
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/love/src/modules/filesystem/physfs/Filesystem.cpp:540:41: warning: 'PHYSFS_getUserDir' is deprecated [-Wdeprecated-declarations]
+C/C++:         static std::string userDir = normalize(PHYSFS_getUserDir());
+C/C++:                                                ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/love/src/libraries/physfs/physfs.h:822:49: note: 'PHYSFS_getUserDir' has been explicitly marked deprecated here
+C/C++: PHYSFS_DECL const char *PHYSFS_getUserDir(void) PHYSFS_DEPRECATED;
+C/C++:                                                 ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/love/src/libraries/physfs/physfs.h:243:42: note: expanded from macro 'PHYSFS_DEPRECATED'
+C/C++: #define PHYSFS_DEPRECATED __attribute__((deprecated))
+C/C++:                                          ^
+C/C++: 1 warning generated.
+C/C++: In file included from /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/love/src/modules/image/magpie/EXRHandler.cpp:32:
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/love/src/libraries/tinyexr/tinyexr.h:7326:15: warning: anonymous non-C-compatible type given name for linkage purposes by typedef declaration; add a tag name here [-Wnon-c-typedef-for-linkage]
+C/C++: typedef struct {
+C/C++:               ^
+C/C++:                HeaderInfo
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/love/src/libraries/tinyexr/tinyexr.h:7349:3: note: type is not C-compatible due to this member declaration
+C/C++:   void clear() {
+C/C++:   ^~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/love/src/libraries/tinyexr/tinyexr.h:7378:3: note: type is given name 'HeaderInfo' for linkage purposes by this typedef declaration
+C/C++: } HeaderInfo;
+C/C++:   ^
+C/C++: 1 warning generated.
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/love/src/modules/joystick/sdl/Joystick.cpp:462:23: warning: implicit conversion from 'std::numeric_limits<unsigned int>::type' (aka 'unsigned int') to 'float' changes value from 4294967295 to 4294967296 [-Wimplicit-const-int-float-conversion]
+C/C++:                 float maxduration = std::numeric_limits<Uint32>::max() / 1000.0f;
+C/C++:                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~
+C/C++: 1 warning generated.
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/love/src/modules/sound/SoundData.cpp:159:17: warning: implicit conversion from 'std::numeric_limits<unsigned long>::type' (aka 'unsigned long') to 'double' changes value from 18446744073709551615 to 18446744073709551616 [-Wimplicit-const-int-float-conversion]
+C/C++:         if (realsize > std::numeric_limits<size_t>::max())
+C/C++:                      ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: 1 warning generated.
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:195:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0,10, -1,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:198:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 0,  0,1),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:208:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 1, -1,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:210:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 2, -1,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:212:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 3, -1,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:214:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 4, -1,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:216:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 5, -1,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:220:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 1, -2,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:221:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 1, -3,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:227:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 6, -1,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:228:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 7, -1,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:229:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 8, -1,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:230:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 9, -1,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:236:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 2, -2,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:237:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 3, -2,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:238:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 2, -3,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:239:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 3, -3,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:242:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 0,  0,1),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:253:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 0, -1,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:257:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 0, -2,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:260:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 0, -3,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:262:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 0, -4,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:264:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 0, -5,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:266:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 0, -6,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:270:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 0, -7,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:271:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 0, -8,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:277:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 0, -9,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:278:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 0,-10,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:279:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 0,-11,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:280:3: warning: shifting a negative signed value is undefined [-Wshift-negative-value]
+C/C++:   OC_DCT_CW_PACK( 0, 0,-12,0),
+C/C++:   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libtheora-1.2.0alpha1/lib/decode.c:150:16: note: expanded from macro 'OC_DCT_CW_PACK'
+C/C++:  (_mag)-(_flip)<<OC_DCT_CW_MAG_SHIFT)
+C/C++:  ~~~~~~~~~~~~~~^
+C/C++: 30 warnings generated.
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:678:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:684:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:690:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:696:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:702:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:708:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:714:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:720:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:728:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:734:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:740:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:746:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:752:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:758:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:764:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:770:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:780:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:786:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:792:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:798:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:804:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:810:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:816:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:822:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:830:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:836:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:842:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:848:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:854:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:860:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:866:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:872:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:882:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:888:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:894:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:900:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:906:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:912:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:918:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:924:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:932:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:938:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:944:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:950:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:956:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:962:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:968:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:974:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:988:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:995:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1002:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1009:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1016:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1023:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1030:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1037:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1045:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1052:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1059:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1066:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1073:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1080:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1087:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1094:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1103:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1110:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1117:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1124:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1131:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1138:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1145:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1152:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1160:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1167:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1174:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1181:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1188:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1195:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1202:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP8
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:291:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP8'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:1209:2: warning: 'register' storage class specifier is deprecated and incompatible with C++17 [-Wdeprecated-register]
+C/C++:         SNDMIX_BEGINSAMPLELOOP16
+C/C++:         ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/libmodplug-0.8.8.4/src/fastmix.cpp:299:2: note: expanded from macro 'SNDMIX_BEGINSAMPLELOOP16'
+C/C++:         register MODCHANNEL * const pChn = pChannel;\
+C/C++:         ^
+C/C++: 80 warnings generated.
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/src/audio/android/SDL_androidaudio.c:203:6: warning: no previous prototype for function 'ANDROIDAUDIO_ResumeDevices' [-Wmissing-prototypes]
+C/C++: void ANDROIDAUDIO_ResumeDevices(void) {}
+C/C++:      ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/src/audio/android/SDL_androidaudio.c:203:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+C/C++: void ANDROIDAUDIO_ResumeDevices(void) {}
+C/C++: ^
+C/C++: static 
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/src/audio/android/SDL_androidaudio.c:204:6: warning: no previous prototype for function 'ANDROIDAUDIO_PauseDevices' [-Wmissing-prototypes]
+C/C++: void ANDROIDAUDIO_PauseDevices(void) {}
+C/C++:      ^
+C/C++: /home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/src/audio/android/SDL_androidaudio.c:204:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+C/C++: void ANDROIDAUDIO_PauseDevices(void) {}
+C/C++: ^
+C/C++: static 
+C/C++: 2 warnings generated.
+
+> Task :love:mergeEmbedReleaseJniLibFolders
+> Task :love:generateEmbedReleaseResValues
+> Task :love:extractDeepLinksForAarEmbedRelease
+> Task :love:generateEmbedReleaseBuildConfig
+> Task :love:generateEmbedReleaseResources
+> Task :love:packageEmbedReleaseResources
+> Task :love:mergeEmbedReleaseNativeLibs
+> Task :love:parseEmbedReleaseLocalResources
+> Task :love:stripEmbedReleaseDebugSymbols
+> Task :love:copyEmbedReleaseJniLibsProjectAndLocalJars
+> Task :love:javaPreCompileEmbedRelease
+> Task :love:mergeEmbedReleaseShaders
+> Task :love:processEmbedReleaseManifest
+> Task :love:compileEmbedReleaseShaders NO-SOURCE
+> Task :love:generateEmbedReleaseAssets UP-TO-DATE
+> Task :love:packageEmbedReleaseAssets
+> Task :love:prepareEmbedReleaseArtProfile
+> Task :love:prepareLintJarForPublish
+> Task :love:processEmbedReleaseJavaRes NO-SOURCE
+> Task :love:generateEmbedReleaseRFile
+> Task :love:mergeEmbedReleaseJavaResource
+> Task :love:extractEmbedReleaseAnnotations
+
+> Task :love:compileEmbedReleaseJavaWithJavac
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:60: warning: [deprecation] OnSystemUiVisibilityChangeListener in View has been deprecated
+public class SDLActivity extends Activity implements View.OnSystemUiVisibilityChangeListener {
+                                                         ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:1664: warning: [deprecation] onSystemUiVisibilityChange(int) in OnSystemUiVisibilityChangeListener has been deprecated
+    public void onSystemUiVisibilityChange(int visibility) {
+                ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:418: warning: [deprecation] locale in Configuration has been deprecated
+                mCurrentLocale = getContext().getResources().getConfiguration().locale;
+                                                                               ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:429: warning: [deprecation] setOnSystemUiVisibilityChangeListener(OnSystemUiVisibilityChangeListener) in View has been deprecated
+        getWindow().getDecorView().setOnSystemUiVisibilityChangeListener(this);
+                                  ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:521: warning: [deprecation] getDefaultDisplay() in WindowManager has been deprecated
+        Display display = activity.getWindowManager().getDefaultDisplay();
+                                                     ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:591: warning: [deprecation] locale in Configuration has been deprecated
+        if (mCurrentLocale == null || !mCurrentLocale.equals(newConfig.locale)) {
+                                                                      ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:592: warning: [deprecation] locale in Configuration has been deprecated
+            mCurrentLocale = newConfig.locale;
+                                      ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:645: warning: [deprecation] onBackPressed() in Activity has been deprecated
+    public void onBackPressed() {
+                ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:659: warning: [deprecation] onBackPressed() in Activity has been deprecated
+            super.onBackPressed();
+                 ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:682: warning: [deprecation] onBackPressed() in Activity has been deprecated
+        super.onBackPressed();
+             ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:782: warning: [deprecation] Handler() in Handler has been deprecated
+    protected static class SDLCommandHandler extends Handler {
+                     ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:804: warning: [deprecation] SYSTEM_UI_FLAG_FULLSCREEN in View has been deprecated
+                                int flags = View.SYSTEM_UI_FLAG_FULLSCREEN |
+                                                ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:805: warning: [deprecation] SYSTEM_UI_FLAG_HIDE_NAVIGATION in View has been deprecated
+                                        View.SYSTEM_UI_FLAG_HIDE_NAVIGATION |
+                                            ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:806: warning: [deprecation] SYSTEM_UI_FLAG_IMMERSIVE_STICKY in View has been deprecated
+                                        View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY |
+                                            ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:807: warning: [deprecation] SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN in View has been deprecated
+                                        View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN |
+                                            ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:808: warning: [deprecation] SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION in View has been deprecated
+                                        View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION |
+                                            ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:809: warning: [deprecation] SYSTEM_UI_FLAG_LAYOUT_STABLE in View has been deprecated
+                                        View.SYSTEM_UI_FLAG_LAYOUT_STABLE | View.INVISIBLE;
+                                            ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:810: warning: [deprecation] setSystemUiVisibility(int) in View has been deprecated
+                                window.getDecorView().setSystemUiVisibility(flags);
+                                                     ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:811: warning: [deprecation] FLAG_FULLSCREEN in LayoutParams has been deprecated
+                                window.addFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN);
+                                                                          ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:812: warning: [deprecation] FLAG_FORCE_NOT_FULLSCREEN in LayoutParams has been deprecated
+                                window.clearFlags(WindowManager.LayoutParams.FLAG_FORCE_NOT_FULLSCREEN);
+                                                                            ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:815: warning: [deprecation] SYSTEM_UI_FLAG_LAYOUT_STABLE in View has been deprecated
+                                int flags = View.SYSTEM_UI_FLAG_LAYOUT_STABLE | View.SYSTEM_UI_FLAG_VISIBLE;
+                                                ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:815: warning: [deprecation] SYSTEM_UI_FLAG_VISIBLE in View has been deprecated
+                                int flags = View.SYSTEM_UI_FLAG_LAYOUT_STABLE | View.SYSTEM_UI_FLAG_VISIBLE;
+                                                                                    ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:816: warning: [deprecation] setSystemUiVisibility(int) in View has been deprecated
+                                window.getDecorView().setSystemUiVisibility(flags);
+                                                     ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:817: warning: [deprecation] FLAG_FORCE_NOT_FULLSCREEN in LayoutParams has been deprecated
+                                window.addFlags(WindowManager.LayoutParams.FLAG_FORCE_NOT_FULLSCREEN);
+                                                                          ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:818: warning: [deprecation] FLAG_FULLSCREEN in LayoutParams has been deprecated
+                                window.clearFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN);
+                                                                            ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:883: warning: [deprecation] getDefaultDisplay() in WindowManager has been deprecated
+                    Display display = ((WindowManager) getSystemService(Context.WINDOW_SERVICE)).getDefaultDisplay();
+                                                                                                ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:885: warning: [deprecation] getRealMetrics(DisplayMetrics) in Display has been deprecated
+                    display.getRealMetrics(realMetrics);
+                           ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:1186: warning: [deprecation] getDefaultDisplay() in WindowManager has been deprecated
+        activity.getWindowManager().getDefaultDisplay().getMetrics(metrics);
+                                   ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:1186: warning: [deprecation] getMetrics(DisplayMetrics) in Display has been deprecated
+        activity.getWindowManager().getDefaultDisplay().getMetrics(metrics);
+                                                       ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:1255: warning: [deprecation] get(String) in BaseBundle has been deprecated
+                    String value = bundle.get(key).toString();
+                                         ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:1609: warning: [deprecation] setColorFilter(int,Mode) in Drawable has been deprecated
+                    drawable.setColorFilter(buttonBackgroundColor, PorterDuff.Mode.MULTIPLY);
+                            ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:1652: warning: [deprecation] SYSTEM_UI_FLAG_FULLSCREEN in View has been deprecated
+                int flags = View.SYSTEM_UI_FLAG_FULLSCREEN |
+                                ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:1653: warning: [deprecation] SYSTEM_UI_FLAG_HIDE_NAVIGATION in View has been deprecated
+                        View.SYSTEM_UI_FLAG_HIDE_NAVIGATION |
+                            ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:1654: warning: [deprecation] SYSTEM_UI_FLAG_IMMERSIVE_STICKY in View has been deprecated
+                        View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY |
+                            ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:1655: warning: [deprecation] SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN in View has been deprecated
+                        View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN |
+                            ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:1656: warning: [deprecation] SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION in View has been deprecated
+                        View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION |
+                            ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:1657: warning: [deprecation] SYSTEM_UI_FLAG_LAYOUT_STABLE in View has been deprecated
+                        View.SYSTEM_UI_FLAG_LAYOUT_STABLE | View.INVISIBLE;
+                            ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:1659: warning: [deprecation] setSystemUiVisibility(int) in View has been deprecated
+                SDLActivity.this.getWindow().getDecorView().setSystemUiVisibility(flags);
+                                                           ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:1665: warning: [deprecation] SYSTEM_UI_FLAG_FULLSCREEN in View has been deprecated
+        if (SDLActivity.mFullscreenModeActive && ((visibility & View.SYSTEM_UI_FLAG_FULLSCREEN) == 0 || (visibility & View.SYSTEM_UI_FLAG_HIDE_NAVIGATION) == 0)) {
+                                                                    ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:1665: warning: [deprecation] SYSTEM_UI_FLAG_HIDE_NAVIGATION in View has been deprecated
+        if (SDLActivity.mFullscreenModeActive && ((visibility & View.SYSTEM_UI_FLAG_FULLSCREEN) == 0 || (visibility & View.SYSTEM_UI_FLAG_HIDE_NAVIGATION) == 0)) {
+                                                                                                                          ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java:1835: warning: [deprecation] FLAG_ACTIVITY_CLEAR_WHEN_TASK_RESET in Intent has been deprecated
+                flags |= Intent.FLAG_ACTIVITY_CLEAR_WHEN_TASK_RESET;
+                               ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/main/java/org/love2d/android/GameActivity.java:108: warning: [deprecation] VIBRATOR_SERVICE in Context has been deprecated
+            vibrator = (Vibrator) getSystemService(Context.VIBRATOR_SERVICE);
+                                                          ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/main/java/org/love2d/android/GameActivity.java:325: warning: [deprecation] vibrate(long) in Vibrator has been deprecated
+            vibrator.vibrate((long) (seconds * 1000.));
+                    ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/main/java/org/love2d/android/GameActivity.java:639: warning: [deprecation] CPU_ABI in Build has been deprecated
+                abi = android.os.Build.CPU_ABI;
+                                      ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLSurface.java:54: warning: [deprecation] getDefaultDisplay() in WindowManager has been deprecated
+        mDisplay = ((WindowManager)context.getSystemService(Context.WINDOW_SERVICE)).getDefaultDisplay();
+                                                                                    ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLSurface.java:121: warning: [deprecation] getRealMetrics(DisplayMetrics) in Display has been deprecated
+                mDisplay.getRealMetrics( realMetrics );
+                        ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLControllerManager.java:522: warning: [deprecation] vibrate(long) in Vibrator has been deprecated
+            haptic.vib.vibrate(length);
+                      ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLControllerManager.java:548: warning: [deprecation] getVibrator() in InputDevice has been deprecated
+                Vibrator vib = device.getVibrator();
+                                     ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLControllerManager.java:561: warning: [deprecation] VIBRATOR_SERVICE in Context has been deprecated
+        Vibrator vib = (Vibrator) SDL.getContext().getSystemService(Context.VIBRATOR_SERVICE);
+                                                                           ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLControllerManager.java:499: warning: [deprecation] vibrate(long) in Vibrator has been deprecated
+                haptic.vib.vibrate(length);
+                          ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/HIDDeviceManager.java:69: warning: [deprecation] <T>getParcelableExtra(String) in Intent has been deprecated
+                UsbDevice usbDevice = intent.getParcelableExtra(UsbManager.EXTRA_DEVICE);
+                                            ^
+  where T is a type-variable:
+    T extends Parcelable declared in method <T>getParcelableExtra(String)
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/HIDDeviceManager.java:72: warning: [deprecation] <T>getParcelableExtra(String) in Intent has been deprecated
+                UsbDevice usbDevice = intent.getParcelableExtra(UsbManager.EXTRA_DEVICE);
+                                            ^
+  where T is a type-variable:
+    T extends Parcelable declared in method <T>getParcelableExtra(String)
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/HIDDeviceManager.java:75: warning: [deprecation] <T>getParcelableExtra(String) in Intent has been deprecated
+                UsbDevice usbDevice = intent.getParcelableExtra(UsbManager.EXTRA_DEVICE);
+                                            ^
+  where T is a type-variable:
+    T extends Parcelable declared in method <T>getParcelableExtra(String)
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/HIDDeviceManager.java:87: warning: [deprecation] <T>getParcelableExtra(String) in Intent has been deprecated
+                BluetoothDevice device = intent.getParcelableExtra(BluetoothDevice.EXTRA_DEVICE);
+                                               ^
+  where T is a type-variable:
+    T extends Parcelable declared in method <T>getParcelableExtra(String)
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/HIDDeviceManager.java:97: warning: [deprecation] <T>getParcelableExtra(String) in Intent has been deprecated
+                BluetoothDevice device = intent.getParcelableExtra(BluetoothDevice.EXTRA_DEVICE);
+                                               ^
+  where T is a type-variable:
+    T extends Parcelable declared in method <T>getParcelableExtra(String)
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/HIDDeviceBLESteamController.java:96: warning: [deprecation] setValue(byte[]) in BluetoothGattCharacteristic has been deprecated
+                    chr.setValue(mValue);
+                       ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/HIDDeviceBLESteamController.java:97: warning: [deprecation] writeCharacteristic(BluetoothGattCharacteristic) in BluetoothGatt has been deprecated
+                    if (!mGatt.writeCharacteristic(chr)) {
+                              ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/HIDDeviceBLESteamController.java:123: warning: [deprecation] setValue(byte[]) in BluetoothGattDescriptor has been deprecated
+                            cccd.setValue(value);
+                                ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/HIDDeviceBLESteamController.java:124: warning: [deprecation] writeDescriptor(BluetoothGattDescriptor) in BluetoothGatt has been deprecated
+                            if (!mGatt.writeDescriptor(cccd)) {
+                                      ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/HIDDeviceBLESteamController.java:456: warning: [deprecation] onCharacteristicRead(BluetoothGatt,BluetoothGattCharacteristic,int) in BluetoothGattCallback has been deprecated
+    public void onCharacteristicRead(BluetoothGatt gatt, BluetoothGattCharacteristic characteristic, int status) {
+                ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/HIDDeviceBLESteamController.java:460: warning: [deprecation] getValue() in BluetoothGattCharacteristic has been deprecated
+            mManager.HIDDeviceFeatureReport(getId(), characteristic.getValue());
+                                                                   ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/HIDDeviceBLESteamController.java:481: warning: [deprecation] onCharacteristicChanged(BluetoothGatt,BluetoothGattCharacteristic) in BluetoothGattCallback has been deprecated
+    public void onCharacteristicChanged(BluetoothGatt gatt, BluetoothGattCharacteristic characteristic) {
+                ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/HIDDeviceBLESteamController.java:486: warning: [deprecation] getValue() in BluetoothGattCharacteristic has been deprecated
+            mManager.HIDDeviceInputReport(getId(), characteristic.getValue());
+                                                                 ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/HIDDeviceBLESteamController.java:490: warning: [deprecation] onDescriptorRead(BluetoothGatt,BluetoothGattDescriptor,int) in BluetoothGattCallback has been deprecated
+    public void onDescriptorRead(BluetoothGatt gatt, BluetoothGattDescriptor descriptor, int status) {
+                ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/HIDDeviceBLESteamController.java:503: warning: [deprecation] setValue(byte[]) in BluetoothGattCharacteristic has been deprecated
+                reportChr.setValue(enterValveMode);
+                         ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/HIDDeviceBLESteamController.java:504: warning: [deprecation] writeCharacteristic(BluetoothGattCharacteristic) in BluetoothGatt has been deprecated
+                gatt.writeCharacteristic(reportChr);
+                    ^
+/home/runner/work/Hollow-city-what-lies-Beneath-AYN-thor-apk-/Hollow-city-what-lies-Beneath-AYN-thor-apk-/love-android/love/src/jni/SDL2/android-project/app/src/main/java/org/libsdl/app/SDLAudioManager.java:253: warning: [deprecation] AudioTrack(int,int,int,int,int,int) in AudioTrack has been deprecated
+                mAudioTrack = new AudioTrack(AudioManager.STREAM_MUSIC, sampleRate, channelConfig, audioFormat, desiredFrames * frameSize, AudioTrack.MODE_STREAM);
+                              ^
+67 warnings
+
+> Task :love:mergeEmbedReleaseGeneratedProguardFiles
+> Task :love:mergeEmbedReleaseConsumerProguardFiles
+> Task :love:syncEmbedReleaseLibJars
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preEmbedNoRecordReleaseBuild UP-TO-DATE
+> Task :app:generateEmbedNoRecordReleaseBuildConfig
+> Task :app:javaPreCompileEmbedNoRecordRelease
+> Task :app:generateEmbedNoRecordReleaseResValues
+> Task :love:writeEmbedReleaseAarMetadata
+> Task :app:mapEmbedNoRecordReleaseSourceSetPaths
+> Task :love:bundleEmbedReleaseLocalLintAar
+> Task :app:generateEmbedNoRecordReleaseResources
+> Task :app:checkEmbedNoRecordReleaseAarMetadata
+> Task :app:packageEmbedNoRecordReleaseResources
+> Task :app:parseEmbedNoRecordReleaseLocalResources
+> Task :app:createEmbedNoRecordReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksEmbedNoRecordRelease
+> Task :love:extractDeepLinksEmbedRelease
+> Task :app:mergeEmbedNoRecordReleaseResources
+> Task :app:processEmbedNoRecordReleaseMainManifest
+> Task :app:processEmbedNoRecordReleaseManifest
+> Task :app:processEmbedNoRecordReleaseManifestForPackage
+> Task :love:compileEmbedReleaseLibraryResources
+> Task :love:bundleLibCompileToJarEmbedRelease
+> Task :app:extractProguardFiles
+> Task :love:bundleLibRuntimeToJarEmbedRelease
+> Task :love:createFullJarEmbedRelease
+> Task :love:writeEmbedReleaseLintModelMetadata
+> Task :app:mergeEmbedNoRecordReleaseJniLibFolders
+> Task :love:copyEmbedReleaseJniLibsProjectOnly
+> Task :app:processEmbedNoRecordReleaseResources
+> Task :app:mergeEmbedNoRecordReleaseNativeLibs
+> Task :app:compileEmbedNoRecordReleaseJavaWithJavac
+> Task :app:stripEmbedNoRecordReleaseDebugSymbols
+> Task :app:extractEmbedNoRecordReleaseNativeSymbolTables
+> Task :app:mergeEmbedNoRecordReleaseNativeDebugMetadata
+> Task :app:checkEmbedNoRecordReleaseDuplicateClasses
+> Task :app:dexBuilderEmbedNoRecordRelease
+> Task :app:desugarEmbedNoRecordReleaseFileDependencies
+> Task :app:lintVitalAnalyzeEmbedNoRecordRelease
+> Task :app:mergeExtDexEmbedNoRecordRelease
+> Task :app:lintVitalReportEmbedNoRecordRelease
+> Task :app:lintVitalEmbedNoRecordRelease
+> Task :app:mergeEmbedNoRecordReleaseArtProfile
+> Task :app:mergeDexEmbedNoRecordRelease
+> Task :app:mergeEmbedNoRecordReleaseShaders
+> Task :app:compileEmbedNoRecordReleaseShaders NO-SOURCE
+> Task :app:generateEmbedNoRecordReleaseAssets UP-TO-DATE
+> Task :app:mergeEmbedNoRecordReleaseAssets
+> Task :app:compileEmbedNoRecordReleaseArtProfile
+> Task :app:processEmbedNoRecordReleaseJavaRes NO-SOURCE
+> Task :app:mergeEmbedNoRecordReleaseJavaResource
+> Task :app:optimizeEmbedNoRecordReleaseResources
+> Task :app:collectEmbedNoRecordReleaseDependencies
+> Task :app:sdkEmbedNoRecordReleaseDependencyData
+> Task :app:validateSigningEmbedNoRecordRelease
+> Task :app:writeEmbedNoRecordReleaseAppMetadata
+> Task :app:writeEmbedNoRecordReleaseSigningConfigVersions
+> Task :app:compressEmbedNoRecordReleaseAssets
+> Task :app:packageEmbedNoRecordRelease
+> Task :app:createEmbedNoRecordReleaseApkListingFileRedirect
+> Task :app:assembleEmbedNoRecordRelease
+
+BUILD SUCCESSFUL in 5m 23s
+76 actionable tasks: 76 executed
