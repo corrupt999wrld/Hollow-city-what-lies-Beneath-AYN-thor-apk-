@@ -30,6 +30,8 @@ PATCHES["main.lua"] = [
      '  {"Y or L1", "your bag; in a shop, ask"}, {"SELECT", "this menu"}, {"START twice", "quit the game"}}'),
     ('text("In a fight: D-Pad picks, Left and Right aim, X loads."',
      'text("In a fight: stick or D-Pad picks and aims, X loads."'),
+    # in shops L1 asks too
+    ('text("ASK (Y)", 4, 68, 64, "center")', 'text("ASK (Y/L1)", 4, 68, 64, "center")'),
     # no crowd limit: everyone is drawn in full
     ("local budget = not busy and 4400 or drunk > 0 and 2000 or 3000",
      "local budget = PORT_BUDGET or (not busy and 4400 or drunk > 0 and 2000 or 3000)"),
@@ -58,6 +60,24 @@ PATCHES["view.lua"] = [
     ("share(math.min(budget or 4400, 3000), 900)",
      "share(math.min(budget or 4400, PORT_BUDGET or 3000), PORT_BUDGET or 900)"),
 ]
+
+# rugs on the floor, and wall fittings drawn as pictures (port/furniture.lua)
+PATCHES["view.lua"].append(
+    ('    elseif r[1] == "carpet" then\n',
+     '    elseif r[1] == "rug" then\n      PORT_RUG(quad, x, y, rw, rh)\n    elseif r[1] == "carpet" then\n'))
+PATCHES["view.lua"].append(
+    ("  textured(base, u, 0, h)\n  local v = u % 32\n",
+     "  textured(base, u, 0, h)\n  local v = u % 32\n"
+     "  if PORT_DECOR and PORT_DECOR(cell, v, X, bottom, unit, fog, h) then return end\n"))
+
+# things partly round a corner are cut off at the corner (port/furniture.lua)
+PATCHES["view.lua"].append(
+    ("      local k, fy, sx = F/o.d, 120 + 16*F/o.d, o.sx + eye*shift(o.d)\n",
+     "      local k, fy, sx = F/o.d, 120 + 16*F/o.d, o.sx + eye*shift(o.d)\n"
+     "      local cut = PORT_CLIP and PORT_CLIP(o.kind, sx, o.d, k, zbuf)\n"))
+PATCHES["view.lua"].append(
+    ("      S.far = false\n      g.pop()\n",
+     "      S.far = false\n      g.pop()\n      if cut then PORT_UNCLIP() end\n"))
 
 # the city sky is painted pictures, and the weather's clouds are soft ones (port/sky.lua)
 PATCHES["view.lua"].append(

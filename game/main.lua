@@ -1688,7 +1688,7 @@ local function hit(x, y, rx, ry, w, h) return rx and x >= rx and x < rx+w and y 
 
 function love.touchpressed(_, x, y)
   if state == "alert" then
-    if D.alertT > 0.6 and hit(x, y, 110, 150, 100, 30) then state = "walk" end
+    if D.alertT > 0.6 and hit(x, y, 40, 142, 240, 40) then state = "walk" end
     return
   end
   if state == "encounter" or state == "chest" or state == "caught" or state == "journal" then return end
@@ -2060,7 +2060,8 @@ local function drawBottom()
     g.setColor(1, 0.85, 0.3); text("ALERT!", 22, 46, 276, "center")
     white()
     text("You have been down here for five minutes.\nThe NEXT DUNGEON button is now in the pause menu (SELECT).", 36, 72, 248, "center")
-    A.frame(110, 150, 100, 30); g.setColor(1, 0.85, 0.3); text("OK (A)", 110, 158, 100, "center")
+    A.frame(40, 142, 240, 40); g.setColor(1, 0.85, 0.3)
+    text("Press A to continue exploring\n"..Dg.called(floor), 40, 148, 240, "center")
     return
   end
   local menu = state == "title" or state == "pause"

@@ -20,5 +20,6 @@ end
 require("game_main")
 require("hd")
 require("walls")
+require("furniture")
 require("sky")
 require("port")

@@ -3,7 +3,9 @@ local Link = require("link")
 local g = love.graphics
 local TW, TH, BW, BH = 400, 240, 320, 240 -- the two 3DS screens
 local SHARP = 3.875                       -- the lower screen at the panel's own 1240x930
-local KEYFILE = "thor_buttons.txt"
+-- A goes wherever you press it: the bottom button gives the Xbox layout. (The
+-- old thor_buttons.txt went by the printed letters, so it is asked afresh.)
+local KEYFILE = "thor_layout.txt"
 
 local gameLoad, gameUpdate, gameDraw = love.load, love.update, love.draw
 local gamePad, gameTouch = love.gamepadpressed, love.touchpressed
@@ -129,12 +131,12 @@ local function collect()
 end
 
 local function ask()
-  g.setColor(0.04, 0.02, 0.03, 0.94); g.rectangle("fill", 40, 70, 320, 100)
+  g.setColor(0.04, 0.02, 0.03, 1); g.rectangle("fill", 40, 62, 320, 112)
   g.setColor(1, 0.85, 0.3)
-  g.printf("Press the button marked A", 40, 88, 320, "center")
+  g.printf("Press the button you want as A", 40, 78, 320, "center")
   g.setColor(0.72, 0.68, 0.6)
-  g.printf("This makes A, B, X and Y match your buttons. To set them again, press both sticks in.",
-    56, 114, 288, "center")
+  g.printf("Xbox style: press the BOTTOM one. Then right is B, left is X and top is Y.\nTo change this later, press both sticks in.",
+    56, 104, 288, "center")
   g.setColor(1, 1, 1)
 end
 

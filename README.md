@@ -31,13 +31,13 @@ In thunder, storms and snow you get cold: after a few seconds out in it the scre
 | SELECT | pause and controls |
 | Press both sticks in | set the A/B/X/Y layout again |
 
-The first time, the game asks you to press the button marked **A**.
+The first time, the game asks you to press the button you want as **A**. For the **Xbox layout** press the bottom one: the right one is then B, the left one X and the top one Y. Go by position, because the letters printed on a stock Thor sit in Nintendo places.
 
 ## What is in here
 | Folder | What it is |
 |---|---|
 | `game` | the game itself, the same files as the 3DS version |
-| `port` | what makes it fit the Thor: two screens, controls, high-resolution textures |
+| `port` | what makes it fit the Thor: two screens, controls, high-resolution textures, pixel-art furniture |
 | `android` | the lower-screen window and app icons |
 | `tools` | builds the APK (runs on GitHub by itself after each update) |
 | `keystore` | the app's signing key. Keep it, or updates can't keep your save |

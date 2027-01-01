@@ -29,6 +29,12 @@ edit("gradle.properties", r"^app\.version_name=.*$", "app.version_name=1.%d" % i
 
 edit("app/src/main/AndroidManifest.xml", r'android:name="org\.love2d\.android\.GameActivity"',
      'android:name="com.corrupt999wrld.hollowcity.HollowActivity"')
+# Android restarts an app on any change it was not told the app can take. Dark
+# mode switching or plugging into a TV must not throw away an unsaved game
+edit("app/src/main/AndroidManifest.xml",
+     r'android:configChanges="orientation\|screenSize\|smallestScreenSize\|screenLayout\|keyboard\|keyboardHidden\|navigation"',
+     'android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation'
+     '|uiMode|density|fontScale|locale|layoutDirection|touchscreen|colorMode|mcc|mnc"')
 # the game never listens, so it should not ask for the microphone
 edit("app/src/main/AndroidManifest.xml", r'^[ \t]*<uses-permission android:name="android\.permission\.RECORD_AUDIO" />\n', "")
 # the Thor is 64-bit: one engine build keeps the app small
